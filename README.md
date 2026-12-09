@@ -2,7 +2,7 @@
 
 Decides whether the player to move in a game of Nim can force a win. I solve the game two ways and check that they agree: a brute-force search of the whole game tree, and the XOR rule (Bouton's theorem).
 
-> **Why I built this:** _[Replace this line with one or two sentences in your own words.]_
+> **Why I built this:** Inspired by 2swap's YouTube video 'I Solved Connect 4' I decided to attempt to solve a different, albeit much simpler, game myself and landed on Nim. I first wrote a brute-force solver, which I then used to check the XOR shortcut for hundreds of random positions.
 
 ## The game
 
